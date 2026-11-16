@@ -438,8 +438,8 @@
   .fsm-node[data-state=error] .sval { color: var(--destructive); }
   .fsm-node[data-state=skipped] .fsm-state { border-style: dashed; }
   .fsm-node[data-state=cancelled] .sval { color: var(--warning); }
-  .fsm-terminal { border-radius: 9999px; padding-inline: 28px; justify-content: center; }
-  .fsm-terminal::after { right: 28px; }
+  .fsm-state.fsm-terminal { border-radius: 24px; padding: 20px 24px; justify-content: center; }
+  .fsm-terminal::after { top: 20px; right: 24px; }
   .fsm-connector { position: absolute; right: -26px; top: 50%; transform: translateY(-50%); color: #9296ac; }
   .fsm-node[data-direction=left] .fsm-connector { right: auto; left: -26px; transform: translateY(-50%) rotate(180deg); }
   .fsm-node[data-direction=down] .fsm-connector { right: 50%; top: auto; bottom: -26px; transform: translateX(50%) rotate(90deg); }
@@ -485,7 +485,7 @@
   .fsm-card { padding: 20px; }
   .fsm-flow { grid-template-columns: minmax(0,1fr); gap: 28px; margin-top: 24px; }
   .fsm-node { grid-column: 1; grid-row: auto; }
-  .fsm-terminal { border-radius: 16px; padding-inline: 18px; }
+  .fsm-state.fsm-terminal { border-radius: 16px; padding: 18px; }
   .fsm-terminal::after { right: 18px; }
   .fsm-node .fsm-connector, .fsm-node[data-direction=left] .fsm-connector, .fsm-node[data-direction=down] .fsm-connector { left: auto; right: 50%; top: auto; bottom: -24px; transform: translateX(50%) rotate(90deg); }
   .fsm-state { min-height: 96px; }
